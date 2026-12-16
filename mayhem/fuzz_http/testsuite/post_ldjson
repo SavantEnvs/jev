@@ -1,0 +1,7 @@
+POST /v1/systemone HTTP/1.1
+Host: 127.0.0.1
+Authorization: Bearer fuzz
+Content-Type: application/ld+json; charset=utf-8
+Content-Length: 171
+
+{"model": "jev-latest", "state": "My invoice shows a charge I do not recognize.", "questions": {"billing": {"type": "noul", "instructions": "Is this a billing problem?"}}}
